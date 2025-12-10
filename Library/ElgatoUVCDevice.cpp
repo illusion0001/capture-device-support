@@ -97,7 +97,7 @@ bool IsNewDeviceType(const EGAVDeviceID& inDeviceID) { return (inDeviceID != dev
 // # Class ElgatoUVCDevice
 //==============================================================================
 
-ElgatoUVCDevice::ElgatoUVCDevice(std::shared_ptr<EGAVHIDInterface> hid, bool isNewDeviceType) : mHIDImpl(hid), mNewDeviceType(isNewDeviceType) {}
+ElgatoUVCDevice::ElgatoUVCDevice(std::shared_ptr<EGAVHIDInterface> hid, bool isNewDeviceType) : mNewDeviceType(isNewDeviceType), mHIDImpl(hid) {}
 
 EGAVResult ElgatoUVCDevice::ReadI2cData(uint8_t inI2CAddress, uint8_t inRegister, uint8_t* outData, uint8_t inLength)
 {

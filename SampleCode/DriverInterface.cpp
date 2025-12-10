@@ -58,7 +58,7 @@ static const int HDMI_PACKET_SIZE = 32;
 
 
 EGAVDeviceProperties::EGAVDeviceProperties(IKsPropertySet* inKsPropertySet, DeviceType inDeviceType)
-	: mICustomPropertySet(inKsPropertySet), mDeviceType(inDeviceType)
+	: mDeviceType(inDeviceType), mICustomPropertySet(inKsPropertySet)
 {
 	switch (inDeviceType)
 	{
